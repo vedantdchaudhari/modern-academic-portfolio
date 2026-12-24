@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Portfolio — Editorial Monograph</title>
+    <meta
+      name="description"
+      content="A refined, light-and-dark editorial academic portfolio design prototype featuring a left vertical navigation rail, scholarly publication index, interactive course accordions, research diagrams, and recognition spotlight."
+    />
+    <meta property="og:title" content="Academic Portfolio — Editorial Monograph" />
+    <meta
+      property="og:description"
+      content="Modern editorial and prestigious academic portfolio design prototype with dual light/dark mode and neutral editable placeholders."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased selection:bg-[#1B2A4A] selection:text-[#FAF8F5] dark:selection:bg-[#C88A36] dark:selection:text-[#0F172A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

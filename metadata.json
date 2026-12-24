@@ -1,0 +1,6 @@
+{
+  "name": "Academic Portfolio — Editorial Monograph",
+  "description": "A refined, light-themed editorial academic portfolio design prototype featuring warm ivory surfaces, deep navy typography, muted gold accents, and structured placeholder sections for profile, education, teaching, research, publications, achievements, experience, and contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
